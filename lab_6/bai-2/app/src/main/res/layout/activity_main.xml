@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FAFAFA"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:id="@+id/inputLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="16dp"
+        android:layout_marginTop="50dp">
+
+        <EditText
+            android:id="@+id/txtNumber"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:hint="@string/textbox_hint"
+            android:inputType="numberDecimal"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text" />
+
+        <Spinner
+            android:id="@+id/spnUnit"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:spinnerMode="dropdown" />
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/resultsScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TableLayout
+            android:id="@+id/resultsTable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp">
+
+            <!-- Header -->
+            <TableRow android:background="#00695C">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Tương đương với"
+                    android:textColor="#FFFFFF"
+                    android:textSize="18sp"
+                    android:padding="10dp"/>
+            </TableRow>
+
+            <!-- 8 dòng kết quả -->
+            <!-- Hải lý -->
+            <TableRow android:padding="10dp">
+                <TextView
+                    android:id="@+id/lblNauticalMile"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="0.0"
+                    android:textSize="16sp"/>
+                <TextView
+                    android:id="@+id/unitNauticalMile"
+                    android:text="@string/unit_nautical_mile"
+                    android:textSize="16sp"/>
+            </TableRow>
+
+            <!-- Dặm -->
+            <TableRow android:padding="10dp">
+                <TextView
+                    android:id="@+id/lblMile"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="0.0"
+                    android:textSize="16sp"/>
+                <TextView
+                    android:id="@+id/unitMile"
+                    android:text="@string/unit_mile"
+                    android:textSize="16sp"/>
+            </TableRow>
+
+            <!-- Kilometer -->
+            <TableRow android:padding="10dp">
+                <TextView
+                    android:id="@+id/lblKilometer"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="0.0"
+                    android:textSize="16sp"/>
+                <TextView
+                    android:id="@+id/unitKilometer"
+                    android:text="@string/unit_kilometer"
+                    android:textSize="16sp"/>
+            </TableRow>
+
+            <!-- Lý -->
+            <TableRow android:padding="10dp">
+                <TextView
+                    android:id="@+id/lblLi"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="0.0"
+                    android:textSize="16sp"/>
+                <TextView
+                    android:id="@+id/unitLi"
+                    android:text="@string/unit_li"
+                    android:textSize="16sp"/>
+            </TableRow>
+
+            <!-- Mét -->
+            <TableRow android:padding="10dp">
+                <TextView
+                    android:id="@+id/lblMeter"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="0.0"
+                    android:textSize="16sp"/>
+                <TextView
+                    android:id="@+id/unitMeter"
+                    android:text="@string/unit_meter"
+                    android:textSize="16sp"/>
+            </TableRow>
+
+            <!-- Yard -->
+            <TableRow android:padding="10dp">
+                <TextView
+                    android:id="@+id/lblYard"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="0.0"
+                    android:textSize="16sp"/>
+                <TextView
+                    android:id="@+id/unitYard"
+                    android:text="@string/unit_yard"
+                    android:textSize="16sp"/>
+            </TableRow>
+
+            <!-- Foot -->
+            <TableRow android:padding="10dp">
+                <TextView
+                    android:id="@+id/lblFoot"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="0.0"
+                    android:textSize="16sp"/>
+                <TextView
+                    android:id="@+id/unitFoot"
+                    android:text="@string/unit_foot"
+                    android:textSize="16sp"/>
+            </TableRow>
+
+            <!-- Inch -->
+            <TableRow android:padding="10dp">
+                <TextView
+                    android:id="@+id/lblInch"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="0.0"
+                    android:textSize="16sp"/>
+                <TextView
+                    android:id="@+id/unitInch"
+                    android:text="@string/unit_inch"
+                    android:textSize="16sp"/>
+            </TableRow>
+
+        </TableLayout>
+    </ScrollView>
+
+</LinearLayout>

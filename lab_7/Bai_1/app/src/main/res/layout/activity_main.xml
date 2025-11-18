@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#FAFAFA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- CARD 1: SELECTORS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="#FFFFFF"
+            android:elevation="6dp"
+            android:layout_marginBottom="16dp"
+            android:radius="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Selectors (Color • Drawable • Text)"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_marginBottom="16dp"/>
+
+            <Button
+                android:id="@+id/btnBgSelector"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/btn_bg_selector"
+                android:text="Background Selector"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp"/>
+
+            <Button
+                android:id="@+id/btnBgSelectorDisabled"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/btn_bg_selector_disabled"
+                android:text="Disabled Selector"
+                android:enabled="false"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp"/>
+
+            <Button
+                android:id="@+id/btnDrawableSelector"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/btn_drawable_selector"
+                android:text="Drawable Selector"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp"/>
+
+            <Button
+                android:id="@+id/btnTxtSelector"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Text Color Selector"
+                android:textColor="@drawable/btn_txt_selector"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+
+
+        <!-- CARD 2: SHAPES -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="#FFFFFF"
+            android:elevation="6dp"
+            android:radius="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Shapes (Round • Gradient • Selector Shape)"
+                android:textSize="20sp"
+                android:textColor="#333333"
+                android:textStyle="bold"
+                android:layout_marginBottom="16dp"/>
+
+            <Button
+                android:id="@+id/btnRoundShape"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/btn_shape_round"
+                android:text="Rounded Shape"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp"/>
+
+            <Button
+                android:id="@+id/btnBgShape"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/btn_shape_gradient"
+                android:text="Gradient Shape"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp"/>
+
+            <Button
+                android:id="@+id/btnSelectorShape"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/btn_selector_shape"
+                android:text="Shape Selector"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+
+        <!-- ============================ -->
+        <!--  ADDED: CUSTOM DIALOG + TOAST -->
+        <!-- ============================ -->
+
+        <Button
+            android:id="@+id/buttonShowCustomDialog"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Show Custom Dialog"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:background="#3F51B5"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/buttonShowCustomToast"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Show Custom Toast"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp"
+            android:background="#009688"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+</ScrollView>
